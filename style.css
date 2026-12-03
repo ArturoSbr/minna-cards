@@ -826,19 +826,11 @@ body {
 }
 
 .study-table .col-english {
-  width: 36%;
+  width: 43%;
 }
 
-.study-table .col-kana {
-  width: 40%;
-}
-
-.study-table .col-kanji {
-  width: 24%;
-}
-
-.study-table .th-mobile {
-  display: none;
+.study-table .col-japanese {
+  width: 57%;
 }
 
 .study-table thead {
@@ -846,7 +838,7 @@ body {
 }
 
 .study-table th {
-  padding: 0.6rem 0.65rem;
+  padding: 0.6rem 0.75rem;
   font-size: 0.7rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -856,7 +848,7 @@ body {
 }
 
 .study-table td {
-  padding: 0.75rem 0.65rem;
+  padding: 0.75rem;
   font-size: 0.9rem;
   line-height: 1.4;
   color: var(--text-primary);
@@ -873,30 +865,16 @@ body {
 }
 
 .study-table .kana-text,
-.study-table .kanji-inline,
-.study-table .kanji-cell {
+.study-table .kanji-text {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 
-.study-table .kanji-inline {
-  display: none;
+.study-table .kanji-text {
   margin-top: 0.15rem;
   font-size: 0.8rem;
   line-height: 1.35;
   color: var(--text-muted);
-}
-
-.study-table .kanji-cell {
-  color: var(--text-muted);
-  font-size: 0.85rem;
-}
-
-.study-table .no-kanji {
-  color: var(--text-muted);
-  opacity: 0.4;
-  font-style: italic;
-  font-size: 0.8rem;
 }
 
 @media (max-width: 480px) {
@@ -906,28 +884,6 @@ body {
 
   .study-table td {
     padding: 0.7rem 0.6rem;
-  }
-
-  .study-table .col-english {
-    width: 43%;
-  }
-
-  .study-table .col-kana {
-    width: 57%;
-  }
-
-  .study-table .th-desktop,
-  .study-table .col-kanji,
-  .study-table .kanji-cell {
-    display: none;
-  }
-
-  .study-table .th-mobile {
-    display: inline;
-  }
-
-  .study-table .kanji-inline {
-    display: block;
   }
 }
 

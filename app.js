@@ -359,29 +359,20 @@ function renderStudyPage() {
         const englishTd = document.createElement("td");
         englishTd.className = "english-cell";
         englishTd.textContent = word.english.join(", ");
-        const kanaTd = document.createElement("td");
-        kanaTd.className = "kana-cell";
+        const japaneseTd = document.createElement("td");
+        japaneseTd.className = "japanese-cell";
         const kanaText = document.createElement("div");
         kanaText.className = "kana-text";
         appendJapaneseWithBreaks(kanaText, word.kana.join(", "));
-        kanaTd.appendChild(kanaText);
+        japaneseTd.appendChild(kanaText);
         if (word.kanji) {
-            const kanjiInline = document.createElement("div");
-            kanjiInline.className = "kanji-inline";
-            appendJapaneseWithBreaks(kanjiInline, word.kanji);
-            kanaTd.appendChild(kanjiInline);
-        }
-        const kanjiTd = document.createElement("td");
-        if (word.kanji) {
-            appendJapaneseWithBreaks(kanjiTd, word.kanji);
-            kanjiTd.className = "kanji-cell";
-        } else {
-            kanjiTd.textContent = "—";
-            kanjiTd.className = "kanji-cell no-kanji";
+            const kanjiText = document.createElement("div");
+            kanjiText.className = "kanji-text";
+            appendJapaneseWithBreaks(kanjiText, word.kanji);
+            japaneseTd.appendChild(kanjiText);
         }
         tr.appendChild(englishTd);
-        tr.appendChild(kanaTd);
-        tr.appendChild(kanjiTd);
+        tr.appendChild(japaneseTd);
         studyTableBody.appendChild(tr);
     });
 }
@@ -659,6 +650,23 @@ function initStudyListeners() {
     studyBackBtn.addEventListener("click", handleQuit);
     studyPrevBtn.addEventListener("click", studyPrevPage);
     studyNextBtn.addEventListener("click", studyNextPage);
+    // Arrow keys to browse pages (stops on first/last page without exiting)
+    document.addEventListener("keydown", (e) => {
+        if (studyScreen.classList.contains("hidden"))
+            return;
+        if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey)
+            return;
+        if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            studyPrevPage();
+        }
+        else if (e.key === "ArrowRight") {
+            e.preventDefault();
+            if (studyPage < studyTotalPages - 1) {
+                studyNextPage();
+            }
+        }
+    });
 }
 // --- Init ---
 function init() {
