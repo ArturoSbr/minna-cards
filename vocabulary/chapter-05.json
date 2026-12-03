@@ -109,47 +109,6 @@
     {
         "id": 9,
         "english": [
-            "electric train"
-        ],
-        "kana": [
-            "でんしゃ"
-        ],
-        "kanji": "電車",
-        "romaji": [
-            "densha"
-        ]
-    },
-    {
-        "id": 10,
-        "english": [
-            "subway",
-            "underground"
-        ],
-        "kana": [
-            "ちかてつ"
-        ],
-        "kanji": "地下鉄",
-        "romaji": [
-            "chikatetsu"
-        ]
-    },
-    {
-        "id": 11,
-        "english": [
-            "Shinkansen",
-            "bullet train"
-        ],
-        "kana": [
-            "しんかんせん"
-        ],
-        "kanji": "新幹線",
-        "romaji": [
-            "shinkansen"
-        ]
-    },
-    {
-        "id": 12,
-        "english": [
             "bus"
         ],
         "kana": [
@@ -161,7 +120,7 @@
         ]
     },
     {
-        "id": 13,
+        "id": 10,
         "english": [
             "taxi"
         ],
@@ -175,7 +134,7 @@
         ]
     },
     {
-        "id": 14,
+        "id": 11,
         "english": [
             "bicycle"
         ],
@@ -188,7 +147,7 @@
         ]
     },
     {
-        "id": 15,
+        "id": 12,
         "english": [
             "on foot"
         ],
@@ -201,7 +160,7 @@
         ]
     },
     {
-        "id": 16,
+        "id": 13,
         "english": [
             "person",
             "people"
@@ -215,7 +174,7 @@
         ]
     },
     {
-        "id": 17,
+        "id": 14,
         "english": [
             "friend"
         ],
@@ -228,7 +187,7 @@
         ]
     },
     {
-        "id": 18,
+        "id": 15,
         "english": [
             "he",
             "boyfriend"
@@ -242,7 +201,7 @@
         ]
     },
     {
-        "id": 19,
+        "id": 16,
         "english": [
             "she",
             "girlfriend"
@@ -256,7 +215,7 @@
         ]
     },
     {
-        "id": 20,
+        "id": 17,
         "english": [
             "family"
         ],
@@ -269,7 +228,7 @@
         ]
     },
     {
-        "id": 21,
+        "id": 18,
         "english": [
             "alone",
             "by oneself"
@@ -284,7 +243,7 @@
         ]
     },
     {
-        "id": 22,
+        "id": 19,
         "english": [
             "last week"
         ],
@@ -297,7 +256,7 @@
         ]
     },
     {
-        "id": 23,
+        "id": 20,
         "english": [
             "this week"
         ],
@@ -310,7 +269,7 @@
         ]
     },
     {
-        "id": 24,
+        "id": 21,
         "english": [
             "next week"
         ],
@@ -323,7 +282,7 @@
         ]
     },
     {
-        "id": 25,
+        "id": 22,
         "english": [
             "last month"
         ],
@@ -336,7 +295,7 @@
         ]
     },
     {
-        "id": 26,
+        "id": 23,
         "english": [
             "this month"
         ],
@@ -349,7 +308,7 @@
         ]
     },
     {
-        "id": 27,
+        "id": 24,
         "english": [
             "next month"
         ],
@@ -362,7 +321,7 @@
         ]
     },
     {
-        "id": 28,
+        "id": 25,
         "english": [
             "last year"
         ],
@@ -375,7 +334,7 @@
         ]
     },
     {
-        "id": 29,
+        "id": 26,
         "english": [
             "this year"
         ],
@@ -388,7 +347,7 @@
         ]
     },
     {
-        "id": 30,
+        "id": 27,
         "english": [
             "next year"
         ],
@@ -401,7 +360,7 @@
         ]
     },
     {
-        "id": 31,
+        "id": 28,
         "english": [
             "-th month of the year"
         ],
@@ -415,7 +374,7 @@
         ]
     },
     {
-        "id": 32,
+        "id": 29,
         "english": [
             "what month"
         ],
@@ -428,7 +387,87 @@
         ]
     },
     {
+        "id": 30,
+        "english": [
+            "subway",
+            "underground"
+        ],
+        "kana": [
+            "ちかてつ"
+        ],
+        "kanji": "地下鉄",
+        "romaji": [
+            "chikatetsu"
+        ]
+    },
+    {
+        "id": 31,
+        "english": [
+            "electric train"
+        ],
+        "kana": [
+            "でんしゃ"
+        ],
+        "kanji": "電車",
+        "romaji": [
+            "densha"
+        ]
+    },
+    {
+        "id": 32,
+        "english": [
+            "local train"
+        ],
+        "kana": [
+            "ふつう"
+        ],
+        "kanji": "普通",
+        "romaji": [
+            "futsuu"
+        ]
+    },
+    {
         "id": 33,
+        "english": [
+            "rapid train"
+        ],
+        "kana": [
+            "きゅうこう"
+        ],
+        "kanji": "急行",
+        "romaji": [
+            "kyuukou"
+        ]
+    },
+    {
+        "id": 34,
+        "english": [
+            "Shinkansen",
+            "bullet train"
+        ],
+        "kana": [
+            "しんかんせん"
+        ],
+        "kanji": "新幹線",
+        "romaji": [
+            "shinkansen"
+        ]
+    },
+    {
+        "id": 35,
+        "english": [
+            "express train"
+        ],
+        "kana": [
+            "とっきゅう"
+        ],
+        "kanji": "特急",
+        "romaji": [
+            "tokkyuu"
+        ]
+    },
+    {
+        "id": 36,
         "english": [
             "first day of the month"
         ],
@@ -441,7 +480,7 @@
         ]
     },
     {
-        "id": 34,
+        "id": 37,
         "english": [
             "second day of the month",
             "two days"
@@ -455,7 +494,7 @@
         ]
     },
     {
-        "id": 35,
+        "id": 38,
         "english": [
             "third day of the month",
             "three days"
@@ -469,7 +508,7 @@
         ]
     },
     {
-        "id": 36,
+        "id": 39,
         "english": [
             "fourth day of the month",
             "four days"
@@ -483,7 +522,7 @@
         ]
     },
     {
-        "id": 37,
+        "id": 40,
         "english": [
             "fifth day of the month",
             "five days"
@@ -497,7 +536,7 @@
         ]
     },
     {
-        "id": 38,
+        "id": 41,
         "english": [
             "sixth day of the month",
             "six days"
@@ -511,7 +550,7 @@
         ]
     },
     {
-        "id": 39,
+        "id": 42,
         "english": [
             "seventh day of the month",
             "seven days"
@@ -525,7 +564,7 @@
         ]
     },
     {
-        "id": 40,
+        "id": 43,
         "english": [
             "eighth day of the month",
             "eight days"
@@ -539,7 +578,7 @@
         ]
     },
     {
-        "id": 41,
+        "id": 44,
         "english": [
             "ninth day of the month",
             "nine days"
@@ -553,7 +592,7 @@
         ]
     },
     {
-        "id": 42,
+        "id": 45,
         "english": [
             "tenth day of the month",
             "ten days"
@@ -567,7 +606,7 @@
         ]
     },
     {
-        "id": 43,
+        "id": 46,
         "english": [
             "fourteenth day of the month",
             "fourteen days"
@@ -581,7 +620,7 @@
         ]
     },
     {
-        "id": 44,
+        "id": 47,
         "english": [
             "twentieth day of the month",
             "twenty days"
@@ -595,7 +634,7 @@
         ]
     },
     {
-        "id": 45,
+        "id": 48,
         "english": [
             "twenty-fourth day of the month",
             "twenty-four days"
@@ -609,7 +648,7 @@
         ]
     },
     {
-        "id": 46,
+        "id": 49,
         "english": [
             "-th day of the month",
             "number of days"
@@ -624,7 +663,7 @@
         ]
     },
     {
-        "id": 47,
+        "id": 50,
         "english": [
             "which day of the month",
             "how many days"
@@ -638,7 +677,7 @@
         ]
     },
     {
-        "id": 48,
+        "id": 51,
         "english": [
             "when"
         ],
@@ -651,7 +690,7 @@
         ]
     },
     {
-        "id": 49,
+        "id": 52,
         "english": [
             "birthday"
         ],
@@ -661,45 +700,6 @@
         "kanji": "誕生日",
         "romaji": [
             "tanjoubi"
-        ]
-    },
-    {
-        "id": 50,
-        "english": [
-            "local train"
-        ],
-        "kana": [
-            "ふつう"
-        ],
-        "kanji": "普通",
-        "romaji": [
-            "futsuu"
-        ]
-    },
-    {
-        "id": 51,
-        "english": [
-            "rapid train"
-        ],
-        "kana": [
-            "きゅうこう"
-        ],
-        "kanji": "急行",
-        "romaji": [
-            "kyuukou"
-        ]
-    },
-    {
-        "id": 52,
-        "english": [
-            "express train"
-        ],
-        "kana": [
-            "とっきゅう"
-        ],
-        "kanji": "特急",
-        "romaji": [
-            "tokkyuu"
         ]
     },
     {
