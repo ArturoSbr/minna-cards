@@ -85,8 +85,8 @@
   {
     "id": 7,
     "english": [
-      "Mr.",
-      "Ms."
+      "Mr. ~",
+      "Ms. ~"
     ],
     "kana": [
       "～さん"
@@ -332,7 +332,7 @@
   {
     "id": 25,
     "english": [
-      "years old"
+      "~ years old"
     ],
     "kana": [
       "～さい"

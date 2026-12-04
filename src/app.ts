@@ -180,6 +180,15 @@ function getJapaneseAnswers(word: Word): string[] {
   return [...word.kana, ...kanjiForms];
 }
 
+/** Whether a kanji string contains kanji in its mandatory part (outside optional [...] segments) */
+function hasMandatoryKanji(kanji: string): boolean {
+  const parts = kanji.split("/").map((k) => k.trim()).filter(Boolean);
+  return (
+    parts.length > 0 &&
+    parts.every((part) => /\p{Script=Han}/u.test(part.replace(/\[[^\]]*\]/g, "")))
+  );
+}
+
 /** Check if user's answer is correct */
 function checkAnswer(input: string, word: Word, mode: QuizMode): boolean {
   const userAnswer = normalize(input);
@@ -566,8 +575,8 @@ function showWord(): void {
     answerInput.placeholder = "Type in English...";
   }
 
-  // Show kanji as supplement (if available)
-  if (word.kanji) {
+  // Show kanji as supplement (in en-to-kana, hide it when the mandatory part has no kanji so it doesn't spoil the answer)
+  if (word.kanji && (state.mode !== "en-to-kana" || hasMandatoryKanji(word.kanji))) {
     promptKanji.textContent = word.kanji;
     promptKanji.style.display = "";
   } else {
