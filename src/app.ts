@@ -212,7 +212,10 @@ function checkAnswer(input: string, word: Word, mode: QuizMode): boolean {
     return word.english.some((e) => {
       const candidates = [e, e.replace(/\([^)]*\)/g, "")];
       return candidates.some((c) =>
-        expandVariants(c).some((v) => v.toLowerCase() === lowerAnswer)
+        expandVariants(c).some((v) => {
+          const lv = v.toLowerCase();
+          return lv === lowerAnswer || (lv.startsWith("to ") && lv.slice(3) === lowerAnswer);
+        })
       );
     });
   }

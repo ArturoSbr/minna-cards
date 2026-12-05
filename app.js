@@ -152,7 +152,10 @@ function checkAnswer(input, word, mode) {
         const lowerAnswer = userAnswer.toLowerCase();
         return word.english.some((e) => {
             const candidates = [e, e.replace(/\([^)]*\)/g, "")];
-            return candidates.some((c) => expandVariants(c).some((v) => v.toLowerCase() === lowerAnswer));
+            return candidates.some((c) => expandVariants(c).some((v) => {
+                const lv = v.toLowerCase();
+                return lv === lowerAnswer || (lv.startsWith("to ") && lv.slice(3) === lowerAnswer);
+            }));
         });
     }
 }

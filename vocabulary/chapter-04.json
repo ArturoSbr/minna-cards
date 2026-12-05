@@ -2,8 +2,8 @@
     {
         "id": 1,
         "english": [
-            "get up",
-            "wake up"
+            "to get up",
+            "to wake up"
         ],
         "kana": [
             "おきます"
@@ -16,8 +16,8 @@
     {
         "id": 2,
         "english": [
-            "sleep",
-            "go to bed"
+            "to sleep",
+            "to go to bed"
         ],
         "kana": [
             "ねます"
@@ -30,7 +30,7 @@
     {
         "id": 3,
         "english": [
-            "work"
+            "to work"
         ],
         "kana": [
             "はたらきます"
@@ -43,9 +43,9 @@
     {
         "id": 4,
         "english": [
-            "take a rest",
-            "take a holiday",
-            "be absent"
+            "to take a rest",
+            "to take a holiday",
+            "to be absent"
         ],
         "kana": [
             "やすみます"
@@ -58,7 +58,7 @@
     {
         "id": 5,
         "english": [
-            "study"
+            "to study"
         ],
         "kana": [
             "べんきょうします"
@@ -72,8 +72,8 @@
     {
         "id": 6,
         "english": [
-            "finish",
-            "end"
+            "to finish",
+            "to end"
         ],
         "kana": [
             "おわります"
