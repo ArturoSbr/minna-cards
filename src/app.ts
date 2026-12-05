@@ -209,7 +209,12 @@ function checkAnswer(input: string, word: Word, mode: QuizMode): boolean {
     );
   } else {
     const lowerAnswer = userAnswer.toLowerCase();
-    return word.english.some((e) => expandVariants(e).some((v) => v.toLowerCase() === lowerAnswer));
+    return word.english.some((e) => {
+      const candidates = [e, e.replace(/\([^)]*\)/g, "")];
+      return candidates.some((c) =>
+        expandVariants(c).some((v) => v.toLowerCase() === lowerAnswer)
+      );
+    });
   }
 }
 
