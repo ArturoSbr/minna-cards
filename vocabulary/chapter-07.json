@@ -2,8 +2,8 @@
     {
         "id": 1,
         "english": [
-            "cut",
-            "slice"
+            "to cut",
+            "to slice"
         ],
         "kana": [
             "きります"
@@ -16,7 +16,7 @@
     {
         "id": 2,
         "english": [
-            "send"
+            "to send"
         ],
         "kana": [
             "おくります"
@@ -29,7 +29,7 @@
     {
         "id": 3,
         "english": [
-            "give"
+            "to give"
         ],
         "kana": [
             "あげます"
@@ -42,8 +42,8 @@
     {
         "id": 4,
         "english": [
-            "receive",
-            "get"
+            "to receive",
+            "to get"
         ],
         "kana": [
             "もらいます"
@@ -56,7 +56,7 @@
     {
         "id": 5,
         "english": [
-            "lend"
+            "to lend"
         ],
         "kana": [
             "かします"
@@ -69,7 +69,7 @@
     {
         "id": 6,
         "english": [
-            "borrow"
+            "to borrow"
         ],
         "kana": [
             "かります"
@@ -82,7 +82,7 @@
     {
         "id": 7,
         "english": [
-            "teach"
+            "to teach"
         ],
         "kana": [
             "おしえます"
@@ -95,7 +95,7 @@
     {
         "id": 8,
         "english": [
-            "learn"
+            "to learn"
         ],
         "kana": [
             "ならいます"
@@ -108,8 +108,8 @@
     {
         "id": 9,
         "english": [
-            "make [a telephone call]",
-            "make [a phone call]"
+            "to make [a telephone call]",
+            "to make [a phone call]"
         ],
         "kana": [
             "かけます"

@@ -2,7 +2,7 @@
     {
         "id": 1,
         "english": [
-            "eat"
+            "to eat"
         ],
         "kana": [
             "たべます"
@@ -15,7 +15,7 @@
     {
         "id": 2,
         "english": [
-            "drink"
+            "to drink"
         ],
         "kana": [
             "のみます"
@@ -28,7 +28,7 @@
     {
         "id": 3,
         "english": [
-            "smoke [a cigarette]"
+            "to smoke [a cigarette]"
         ],
         "kana": [
             "すいます"
@@ -41,9 +41,9 @@
     {
         "id": 4,
         "english": [
-            "see",
-            "look at",
-            "watch"
+            "to see",
+            "to look at",
+            "to watch"
         ],
         "kana": [
             "みます"
@@ -56,8 +56,8 @@
     {
         "id": 5,
         "english": [
-            "hear",
-            "listen"
+            "to hear",
+            "to listen"
         ],
         "kana": [
             "ききます"
@@ -70,7 +70,7 @@
     {
         "id": 6,
         "english": [
-            "read"
+            "to read"
         ],
         "kana": [
             "よみます"
@@ -83,9 +83,9 @@
     {
         "id": 7,
         "english": [
-            "write",
-            "draw",
-            "paint"
+            "to write",
+            "to draw",
+            "to paint"
         ],
         "kana": [
             "かきます"
@@ -98,7 +98,7 @@
     {
         "id": 8,
         "english": [
-            "buy"
+            "to buy"
         ],
         "kana": [
             "かいます"
@@ -111,9 +111,9 @@
     {
         "id": 9,
         "english": [
-            "take [a photograph]",
-            "take [a photo]",
-            "take [a picture]"
+            "to take [a photograph]",
+            "to take [a photo]",
+            "to take [a picture]"
         ],
         "kana": [
             "とります"
@@ -126,8 +126,8 @@
     {
         "id": 10,
         "english": [
-            "do",
-            "play"
+            "to do",
+            "to play"
         ],
         "kana": [
             "します"
@@ -140,7 +140,7 @@
     {
         "id": 11,
         "english": [
-            "meet [a friend]"
+            "to meet [a friend]"
         ],
         "kana": [
             "あいます"
