@@ -21,3 +21,7 @@ and start studying right away without accounts or installs.
 - **Quiz mode**: Practice English -> Kana or Kana -> English.
 - **Configurable sessions**: Select chapters and set how many words to quiz.
 - **Missed word review**: Automatically re-tests words answered incorrectly.
+
+---
+
+© 2026 Arturo Soberon. All rights reserved.
