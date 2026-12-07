@@ -701,19 +701,20 @@ function showResult(correct: boolean, word: Word, userInput?: string | null): vo
     }
   }
 
-  // Show alternative meanings
-  const altLines: string[] = [];
+  // Show prompt reference (English in en-to-kana, Kana in kana-to-en)
+  let referenceText = "";
 
   if (state?.mode === "en-to-kana" && word.english.length > 0) {
-    altLines.push(`English: ${word.english.join(", ")}`);
+    referenceText = `English: ${word.english.join(", ")}`;
   } else if (state?.mode === "kana-to-en" && word.kana.length > 0) {
-    altLines.push(`Kana: ${word.kana.join(", ")}`);
+    referenceText = `Kana: ${word.kana.join(", ")}`;
   }
 
-  if (altLines.length > 0) {
-    resultAlts.innerHTML = `<div class="alt-heading">Also</div>${altLines.join("<br>")}`;
+  if (referenceText) {
+    resultAlts.textContent = referenceText;
     resultAlts.style.display = "";
   } else {
+    resultAlts.textContent = "";
     resultAlts.style.display = "none";
   }
 

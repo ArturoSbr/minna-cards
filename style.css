@@ -657,12 +657,6 @@ body {
   line-height: 1.6;
 }
 
-.result-alts .alt-heading {
-  font-weight: 500;
-  color: var(--text-muted);
-  margin-bottom: var(--space-xs);
-}
-
 .continue-hint {
   font-size: 0.75rem;
   color: var(--text-muted);
